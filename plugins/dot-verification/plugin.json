@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "dot-verification",
+  "version": "1.0.0",
+  "description": "Verify results before reporting success",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Dot Verification",
+        "shortDescription": "Verify results before reporting success",
+        "longDescription": "Verify results before reporting success. Private, text-only; no additional permissions or scripts.",
+        "category": "Productivity",
+        "defaultPrompt": [
+          "Verification: check whether this result is really complete."
+        ],
+        "developerName": "nightside123"
+      }
+    }
+  },
+  "author": {
+    "name": "nightside123"
+  },
+  "repository": "https://github.com/nightside123/dot-skill"
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "dot-concise",
+  "version": "1.0.0",
+  "description": "Concise answers without sacrificing accuracy",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Dot Concise (Caveman-inspired)",
+        "shortDescription": "Concise answers without sacrificing accuracy",
+        "longDescription": "Concise answers without sacrificing accuracy. Private, text-only; no additional permissions or scripts.",
+        "category": "Productivity",
+        "defaultPrompt": [
+          "Caveman: give me just the gist."
+        ],
+        "developerName": "nightside123"
+      }
+    }
+  },
+  "author": {
+    "name": "nightside123"
+  },
+  "repository": "https://github.com/nightside123/dot-skill"
+}

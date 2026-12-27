@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "dot-agent-writing",
+  "version": "1.0.0",
+  "description": "Write clear reusable instructions for AI workflows.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Dot Agent Writing",
+        "shortDescription": "Write clear reusable instructions for AI workflows.",
+        "longDescription": "Write clear reusable instructions for AI workflows. Text-only, no scripts or additional tool permissions.",
+        "category": "Productivity",
+        "defaultPrompt": [
+          "Agent Writing: help me with this workflow."
+        ],
+        "developerName": "nightside123"
+      }
+    }
+  },
+  "author": {
+    "name": "nightside123"
+  },
+  "repository": "https://github.com/nightside123/dot-skill"
+}

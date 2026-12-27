@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "dot-presentation",
+  "version": "1.0.0",
+  "description": "Plan clear visual presentations and slide narratives.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Dot Presentation",
+        "shortDescription": "Plan clear visual presentations and slide narratives.",
+        "longDescription": "Plan clear visual presentations and slide narratives. Text-only, no scripts or additional tool permissions.",
+        "category": "Productivity",
+        "defaultPrompt": [
+          "Presentation: help me with this workflow."
+        ],
+        "developerName": "nightside123"
+      }
+    }
+  },
+  "author": {
+    "name": "nightside123"
+  },
+  "repository": "https://github.com/nightside123/dot-skill"
+}
